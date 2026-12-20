@@ -1,0 +1,62 @@
+.formulario {
+  background-color: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-superficie);
+  padding: var(--espaco-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-24);
+}
+
+.alertaErro {
+  padding: var(--espaco-12);
+  border: 1px solid var(--cor-erro);
+  border-radius: var(--raio-controle);
+  background-color: var(--cor-erro-fundo);
+  color: var(--cor-erro);
+  font-size: var(--tamanho-texto-pequeno);
+}
+
+.notaObrigatorios {
+  font-size: var(--tamanho-texto-pequeno);
+  color: var(--cor-texto-secundario);
+}
+
+.asterisco {
+  color: var(--cor-erro);
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--espaco-16);
+}
+
+.acoes {
+  display: flex;
+  gap: var(--espaco-8);
+  padding-top: var(--espaco-16);
+  border-top: 1px solid var(--cor-borda);
+}
+
+.botaoAcao {
+  flex: 1;
+}
+
+@media (min-width: 640px) {
+  .formulario {
+    padding: var(--espaco-24);
+  }
+
+  .grade {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .acoes {
+    justify-content: flex-end;
+  }
+
+  .botaoAcao {
+    flex: none;
+  }
+}

@@ -1,0 +1,69 @@
+.paginacao {
+  background-color: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-superficie);
+  padding: var(--espaco-12) var(--espaco-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-12);
+}
+
+.resumo {
+  font-size: var(--tamanho-texto-pequeno);
+  color: var(--cor-texto-secundario);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.destaque {
+  color: var(--cor-texto-principal);
+  font-weight: var(--peso-seminegrito);
+}
+
+/* Mobile first: indicador acima para não espremer os botões em telas de 360px */
+.controles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    'indicador indicador'
+    'anterior proxima';
+  gap: var(--espaco-8);
+  align-items: center;
+}
+
+.indicadorPagina {
+  grid-area: indicador;
+  text-align: center;
+  font-size: var(--tamanho-texto-pequeno);
+  font-weight: var(--peso-medio);
+  color: var(--cor-texto-principal);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.botaoAnterior {
+  grid-area: anterior;
+}
+
+.botaoProxima {
+  grid-area: proxima;
+}
+
+@media (min-width: 640px) {
+  .paginacao {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--espaco-12) var(--espaco-24);
+  }
+
+  .resumo {
+    text-align: left;
+  }
+
+  .controles {
+    display: flex;
+    align-items: center;
+    gap: var(--espaco-12);
+  }
+}

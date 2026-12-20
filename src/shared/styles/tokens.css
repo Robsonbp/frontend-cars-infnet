@@ -1,0 +1,54 @@
+:root {
+  /* Paleta principal */
+  --cor-primaria: #0f4c81;
+  --cor-primaria-hover: #0c3d68;
+  --cor-secundaria: #475569;
+
+  /* Superfícies e texto */
+  --cor-fundo: #f8fafc;
+  --cor-superficie: #ffffff;
+  --cor-texto-principal: #0f172a;
+  --cor-texto-secundario: #475569;
+  --cor-texto-sobre-primaria: #ffffff;
+
+  /* Bordas */
+  --cor-borda: #e2e8f0;
+  --cor-borda-forte: #cbd5e1;
+
+  /* Estados semânticos (mensagens e badges) */
+  --cor-sucesso: #15803d;
+  --cor-sucesso-fundo: #f0fdf4;
+  --cor-erro: #b91c1c;
+  --cor-erro-fundo: #fef2f2;
+  --cor-alerta: #b45309;
+  --cor-alerta-fundo: #fffbeb;
+
+  /* Tipografia (em rem para respeitar zoom de acessibilidade) */
+  --fonte-principal: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --tamanho-texto-pequeno: 0.8125rem; /* 13px - labels e cabeçalhos */
+  --tamanho-texto-padrao: 0.875rem;   /* 14px - corpo e campos */
+  --tamanho-texto-medio: 1rem;        /* 16px - texto de destaque */
+  --tamanho-texto-grande: 1.125rem;   /* 18px - subtítulos */
+  --tamanho-texto-titulo: 1.5rem;     /* 24px - títulos de página */
+  --peso-normal: 400;
+  --peso-medio: 500;
+  --peso-seminegrito: 600;
+
+  /* Escala de espaçamento (múltiplos de 4px) */
+  --espaco-4: 4px;
+  --espaco-8: 8px;
+  --espaco-12: 12px;
+  --espaco-16: 16px;
+  --espaco-24: 24px;
+  --espaco-32: 32px;
+  --espaco-48: 48px;
+
+  /* Raios, sombras e dimensões */
+  --raio-controle: 6px;
+  --raio-superficie: 8px;
+  --sombra-elevada: 0 4px 12px rgba(15, 23, 42, 0.08);
+  --altura-controle: 40px;
+
+  /* Microinterações */
+  --transicao-rapida: 150ms ease;
+}

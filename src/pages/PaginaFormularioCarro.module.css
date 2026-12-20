@@ -1,0 +1,119 @@
+.pagina {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-16);
+}
+
+.linkVoltar {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espaco-8);
+  width: fit-content;
+  color: var(--cor-texto-secundario);
+  font-size: var(--tamanho-texto-pequeno);
+  font-weight: var(--peso-medio);
+  text-decoration: none;
+  transition: color var(--transicao-rapida);
+}
+
+.linkVoltar:hover {
+  color: var(--cor-primaria);
+}
+
+.cabecalho {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-4);
+}
+
+.subtitulo {
+  color: var(--cor-texto-secundario);
+  font-size: var(--tamanho-texto-padrao);
+}
+
+.estado {
+  background-color: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-superficie);
+  padding: var(--espaco-32) var(--espaco-16);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espaco-12);
+  text-align: center;
+}
+
+.textosEstado {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-4);
+}
+
+.tituloEstado {
+  font-size: var(--tamanho-texto-grande);
+  font-weight: var(--peso-seminegrito);
+  color: var(--cor-texto-principal);
+}
+
+.textoEstado {
+  font-size: var(--tamanho-texto-padrao);
+  color: var(--cor-texto-secundario);
+}
+
+.acoesEstado {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--espaco-8);
+}
+
+.linkSecundario {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espaco-8);
+  height: var(--altura-controle);
+  padding: 0 var(--espaco-16);
+  border: 1px solid var(--cor-borda-forte);
+  border-radius: var(--raio-controle);
+  background-color: var(--cor-superficie);
+  color: var(--cor-texto-principal);
+  font-size: var(--tamanho-texto-padrao);
+  font-weight: var(--peso-medio);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color var(--transicao-rapida);
+}
+
+.linkSecundario:hover {
+  background-color: var(--cor-fundo);
+}
+
+.iconeNeutro {
+  color: var(--cor-texto-secundario);
+}
+
+.iconeErro {
+  color: var(--cor-erro);
+}
+
+.iconeGirando {
+  color: var(--cor-primaria);
+  animation: girar 1s linear infinite;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (min-width: 640px) {
+  .pagina {
+    gap: var(--espaco-24);
+  }
+}

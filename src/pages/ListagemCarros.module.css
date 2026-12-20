@@ -1,0 +1,147 @@
+.pagina {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-16);
+}
+
+.cabecalho {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-16);
+}
+
+.titulos {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-4);
+}
+
+.subtitulo {
+  color: var(--cor-texto-secundario);
+  font-size: var(--tamanho-texto-padrao);
+}
+
+.acoesCabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaco-8);
+}
+
+.acaoCabecalho {
+  flex: 1;
+}
+
+/* Reproduz a variante primária de Botao preservando a semântica nativa de <Link> */
+.linkNovoCarro {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espaco-8);
+  height: var(--altura-controle);
+  padding: 0 var(--espaco-16);
+  border-radius: var(--raio-controle);
+  background-color: var(--cor-primaria);
+  color: var(--cor-texto-sobre-primaria);
+  font-size: var(--tamanho-texto-padrao);
+  font-weight: var(--peso-medio);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color var(--transicao-rapida);
+}
+
+.linkNovoCarro:hover {
+  background-color: var(--cor-primaria-hover);
+}
+
+.alertaErro {
+  padding: var(--espaco-12) var(--espaco-16);
+  border: 1px solid var(--cor-erro);
+  border-radius: var(--raio-controle);
+  background-color: var(--cor-erro-fundo);
+  color: var(--cor-erro);
+  font-size: var(--tamanho-texto-pequeno);
+}
+
+.alertaAviso {
+  padding: var(--espaco-12) var(--espaco-16);
+  border: 1px solid var(--cor-sucesso);
+  border-radius: var(--raio-controle);
+  background-color: var(--cor-sucesso-fundo);
+  color: var(--cor-sucesso);
+  font-size: var(--tamanho-texto-pequeno);
+}
+
+.resumoBusca {
+  font-size: var(--tamanho-texto-pequeno);
+  color: var(--cor-texto-secundario);
+}
+
+.estado {
+  background-color: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-superficie);
+  padding: var(--espaco-32) var(--espaco-16);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espaco-12);
+  text-align: center;
+}
+
+.textosEstado {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-4);
+}
+
+.tituloEstado {
+  font-size: var(--tamanho-texto-grande);
+  font-weight: var(--peso-seminegrito);
+  color: var(--cor-texto-principal);
+}
+
+.textoEstado {
+  font-size: var(--tamanho-texto-padrao);
+  color: var(--cor-texto-secundario);
+}
+
+.iconeNeutro {
+  color: var(--cor-texto-secundario);
+}
+
+.iconeErro {
+  color: var(--cor-erro);
+}
+
+.iconeGirando {
+  color: var(--cor-primaria);
+  animation: girar 1s linear infinite;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (min-width: 640px) {
+  .pagina {
+    gap: var(--espaco-24);
+  }
+
+  .cabecalho {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .acoesCabecalho {
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+  }
+
+  .acaoCabecalho {
+    flex: none;
+  }
+}

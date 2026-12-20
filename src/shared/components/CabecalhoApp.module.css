@@ -1,0 +1,121 @@
+.cabecalho {
+  background-color: var(--cor-superficie);
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.conteudo {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: var(--espaco-12) var(--espaco-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-12);
+}
+
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espaco-8);
+  color: var(--cor-texto-principal);
+  text-decoration: none;
+  width: fit-content;
+}
+
+.marca:hover .nomeSistema {
+  color: var(--cor-primaria);
+}
+
+.iconeMarca {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--raio-controle);
+  background-color: var(--cor-fundo);
+  border: 1px solid var(--cor-borda);
+  color: var(--cor-primaria);
+  flex-shrink: 0;
+}
+
+.nomeSistema {
+  font-size: var(--tamanho-texto-grande);
+  font-weight: var(--peso-seminegrito);
+  transition: color var(--transicao-rapida);
+}
+
+.areaUsuario {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espaco-12);
+  min-width: 0;
+}
+
+.perfil {
+  display: flex;
+  align-items: center;
+  gap: var(--espaco-12);
+  min-width: 0;
+}
+
+.avatar,
+.avatarFallback {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.avatar {
+  object-fit: cover;
+  border: 1px solid var(--cor-borda);
+}
+
+.avatarFallback {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--cor-fundo);
+  border: 1px solid var(--cor-borda);
+  color: var(--cor-primaria);
+  font-size: var(--tamanho-texto-pequeno);
+  font-weight: var(--peso-seminegrito);
+}
+
+.dadosUsuario {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.nomeUsuario {
+  font-size: var(--tamanho-texto-padrao);
+  font-weight: var(--peso-medio);
+  color: var(--cor-texto-principal);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cargoUsuario {
+  font-size: var(--tamanho-texto-pequeno);
+  color: var(--cor-texto-secundario);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (min-width: 640px) {
+  .conteudo {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--espaco-12) var(--espaco-24);
+  }
+
+  .areaUsuario {
+    justify-content: flex-end;
+    gap: var(--espaco-16);
+  }
+}

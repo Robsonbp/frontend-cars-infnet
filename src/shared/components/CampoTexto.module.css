@@ -1,0 +1,52 @@
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-4);
+}
+
+.rotulo {
+  font-size: var(--tamanho-texto-pequeno);
+  font-weight: var(--peso-medio);
+  color: var(--cor-texto-secundario);
+}
+
+.obrigatorio {
+  margin-left: var(--espaco-4);
+  color: var(--cor-erro);
+}
+
+.entrada {
+  width: 100%;
+  height: var(--altura-controle);
+  padding: 0 var(--espaco-12);
+  border: 1px solid var(--cor-borda-forte);
+  border-radius: var(--raio-controle);
+  background-color: var(--cor-superficie);
+  color: var(--cor-texto-principal);
+  font-size: var(--tamanho-texto-padrao);
+  transition: border-color var(--transicao-rapida);
+}
+
+.entrada:focus-visible {
+  border-color: var(--cor-primaria);
+}
+
+.entrada:disabled {
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto-secundario);
+  cursor: not-allowed;
+}
+
+.entradaComErro {
+  border-color: var(--cor-erro);
+}
+
+.entradaComErro:focus-visible {
+  border-color: var(--cor-erro);
+  outline-color: var(--cor-erro);
+}
+
+.mensagemErro {
+  font-size: var(--tamanho-texto-pequeno);
+  color: var(--cor-erro);
+}

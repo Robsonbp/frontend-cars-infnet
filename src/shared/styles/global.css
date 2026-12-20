@@ -1,0 +1,81 @@
+/* Garante que padding e borda não somem ao width/height declarado */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  font-family: var(--fonte-principal);
+  font-size: var(--tamanho-texto-padrao);
+  font-weight: var(--peso-normal);
+  line-height: 1.5;
+  color: var(--cor-texto-principal);
+  background-color: var(--cor-fundo);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: var(--tamanho-texto-titulo);
+  font-weight: var(--peso-seminegrito);
+  line-height: 1.25;
+}
+
+h2 {
+  font-size: var(--tamanho-texto-grande);
+  font-weight: var(--peso-seminegrito);
+  line-height: 1.3;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Elementos de formulário não herdam fonte do body por padrão no navegador */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+a {
+  color: var(--cor-primaria);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Mantém foco visível apenas para navegação por teclado */
+:focus-visible {
+  outline: 2px solid var(--cor-primaria);
+  outline-offset: 2px;
+}
